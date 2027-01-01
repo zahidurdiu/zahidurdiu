@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm MD. Zahidur Rahman
 
-<!--
-**zahidurdiu/zahidurdiu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-Stack Developer based in Dhaka, Bangladesh. I build custom web applications and business websites, with Laravel as my main stack.
 
-Here are some ideas to get you started:
+Since 2019, I've worked across Laravel, React, Vue.js and WordPress projects. I'm currently a Senior Web Developer at Roopokar (since July 2022), and I'm open to remote roles and projects worldwide.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work with
+
+- **Backend:** Laravel, PHP, MySQL
+- **Frontend:** React, Vue.js, Livewire, Inertia.js, Alpine.js, Tailwind CSS, JavaScript
+- **WordPress:** WordPress, WooCommerce, Elementor Pro
+
+## Recent work
+
+- [Blueprint Edge](https://blueprintsedge.com/)
+- [Tresendo](https://tresendo.com/)
+- [Dial2Support](https://dial2support.com/)
+
+## Connect
+
+- LinkedIn: https://www.linkedin.com/in/mdzahidurrahman/
+- Location: Dhaka, Bangladesh — open to remote work worldwide
